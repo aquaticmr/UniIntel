@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "source_url": "https://www.mit.edu",
+  "data_type": "faculty",
+  "data": {
+    "data_type": "faculty",
+    "faculty_members": [],
+    "total_faculty": 0
+  },
+  "validated": false,
+  "extracted_at": "2026-03-06T12:56:38.674248"
+}

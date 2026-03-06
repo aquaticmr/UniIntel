@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "source_url": "https://www.mit.edu",
+  "data_type": "courses",
+  "data": {
+    "data_type": "courses",
+    "courses": [],
+    "total_courses": 0
+  },
+  "validated": false,
+  "extracted_at": "2026-03-06T12:56:33.972325"
+}
